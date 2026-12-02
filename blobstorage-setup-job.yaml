@@ -1,9 +1,3 @@
-# AI Tool Usage BOM
-# ------------------
-#
-# AI Tools Used:
-# - Anthropic Claude Haiku 5.5
-#
 apiVersion: batch/v1
 kind: Job
 metadata:

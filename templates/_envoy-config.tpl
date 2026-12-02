@@ -126,7 +126,7 @@ resources:
                 address:
                   socket_address:
                     address: log-store-headless
-                    port_value: 50051
+                    port_value: 8080
     circuit_breakers:
       thresholds:
         - priority: DEFAULT

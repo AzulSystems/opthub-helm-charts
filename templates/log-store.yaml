@@ -96,8 +96,6 @@ spec:
         ports:
         - containerPort: 8080
           name: http-endpoint
-        - containerPort: 50051
-          name: grpc-external
 {{- if .Values.logStore.resources }}
         resources: {{- .Values.logStore.resources | toYaml | nindent 10 }}
 {{- end }}
@@ -187,6 +185,6 @@ spec:
     - name: grpc-server
       protocol: TCP
       port: {{ .Values.logStore.service.grpc.port }}
-      targetPort: 50051
+      targetPort: 8080
 
 {{- end}}

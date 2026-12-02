@@ -651,6 +651,7 @@ grafana:
   adminPassword: admin
 
 prometheus:
+  # To enable Azul's preconfigured monitoring, use values-monitoring.yaml
   enabled: false
 
 ##########################################################################################

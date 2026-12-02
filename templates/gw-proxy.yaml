@@ -186,7 +186,7 @@ spec:
     - port: 50051
       protocol: TCP
       name: grpc
-      targetPort: 50051
+      targetPort: 8080
   selector:
     app: log-store
 {{- end }}

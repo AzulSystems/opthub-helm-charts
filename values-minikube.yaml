@@ -1,9 +1,3 @@
-# AI Tool Usage BOM
-# ------------------
-#
-# AI Tools Used:
-# - Anthropic Claude Haiku 5.5
-#
 ---
 ###################################################################################################
 # Minikube uses a reduced resource setup, which might cause clients to go to local fallback.      #
